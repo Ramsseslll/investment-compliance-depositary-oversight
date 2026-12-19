@@ -1,0 +1,21 @@
+fund_id,security_id,isin,security_name,issuer,asset_class,quantity,price_pln,price_date
+FUND-A,A-001,PL0000000101,Northwind Utilities,Northwind Group,Equity,1000,180,2026-11-30
+FUND-A,A-002,PL0000000102,Northwind Logistics,Northwind Group,Equity,500,250,2026-11-30
+FUND-A,A-003,PL0000000103,Alpine Utilities,Alpine Holdings,Equity,400,450,2026-11-30
+FUND-A,A-004,PL0000000104,Cedar Healthcare,Cedar Health,Equity,500,230,2026-11-30
+FUND-A,A-005,PL0000000105,Baltic Consumer,Baltic Consumer SA,Equity,400,300,2026-11-30
+FUND-A,A-006,PL0000000106,Urban Technology,Urban Technology SA,Equity,500,250,2026-11-30
+FUND-A,A-007,PL0000000107,Delta Structured Note,Delta Capital,Structured Note,100,300,2026-11-30
+FUND-B,B-001,PL0000000201,Poland Treasury 2028,Republic of Poland,Treasury,1000,270,2026-11-30
+FUND-B,B-002,XS0000000202,Northwind Finance 2029,Northwind Group,Bond,1000,390,2026-11-30
+FUND-B,B-003,XS0000000203,Meridian 2030,Meridian Holdings,Bond,700,250,2026-11-30
+FUND-B,B-004,XS0000000204,Birch 2027,Birch SA,Bond,600,200,2026-11-30
+FUND-B,B-005,XS0000000205,Riverbank 2029,Riverbank PLC,Bond,500,200,2026-11-30
+FUND-B,B-006,XS0000000206,Stonebridge 2028,Stonebridge Group,Bond,350,200,2026-11-30
+FUND-C,C-001,PL0000000301,Albridge Equity,Albridge SA,Equity,600,300,2026-11-30
+FUND-C,C-002,XS0000000302,Wavestone 2029,Wavestone Group,Bond,700,200,2026-11-20
+FUND-C,C-003,PL0000000303,Horizon Index ETF,Horizon Funds,ETF,400,250,2026-11-30
+FUND-C,C-004,PL0000000304,Cypress Equity,Cypress SA,Equity,550,200,2026-11-30
+FUND-C,C-005,XS0000000305,Seabrook 2030,Seabrook Capital,Bond,450,200,2026-11-30
+FUND-C,C-006,XS0000000306,Aster 2028,Aster Group,Bond,400,200,2026-11-30
+FUND-C,C-007,,Evergreen Equity,Evergreen SA,Equity,350,200,2026-11-30

@@ -1,0 +1,22 @@
+test_asset_eligibility (test_controls.ControlReviewTests.test_asset_eligibility) ... ok
+test_cash_difference_650 (test_controls.ControlReviewTests.test_cash_difference_650) ... ok
+test_cash_tolerance_one_pln_is_allowed (test_controls.ControlReviewTests.test_cash_tolerance_one_pln_is_allowed) ... ok
+test_custody_only_position (test_controls.ControlReviewTests.test_custody_only_position) ... ok
+test_duplicate_holding_detected (test_controls.ControlReviewTests.test_duplicate_holding_detected) ... ok
+test_expected_number_of_open_items (test_controls.ControlReviewTests.test_expected_number_of_open_items) ... ok
+test_future_cash_excluded_at_cutoff (test_controls.ControlReviewTests.test_future_cash_excluded_at_cutoff) ... ok
+test_future_price_is_rejected (test_controls.ControlReviewTests.test_future_price_is_rejected) ... ok
+test_issuer_grouped_across_two_securities (test_controls.ControlReviewTests.test_issuer_grouped_across_two_securities) ... ok
+test_missing_custody_cash_statement (test_controls.ControlReviewTests.test_missing_custody_cash_statement) ... ok
+test_missing_isin (test_controls.ControlReviewTests.test_missing_isin) ... ok
+test_nav_ties_to_accounting_sources (test_controls.ControlReviewTests.test_nav_ties_to_accounting_sources) ... ok
+test_position_difference (test_controls.ControlReviewTests.test_position_difference) ... ok
+test_second_issuer_limit (test_controls.ControlReviewTests.test_second_issuer_limit) ... ok
+test_stale_price (test_controls.ControlReviewTests.test_stale_price) ... ok
+test_three_funds_and_20_positions (test_controls.ControlReviewTests.test_three_funds_and_20_positions) ... ok
+test_unrecognized_fund_detected (test_controls.ControlReviewTests.test_unrecognized_fund_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.003s
+
+OK

@@ -1,0 +1,4 @@
+fund_id,fund_name,nav_pln,max_issuer_weight,allowed_asset_classes,max_price_age_days,cash_tolerance_pln
+FUND-A,Baltic Equity Strategy,1115000,0.25,Equity|ETF,5,1.00
+FUND-B,Core Income Fund,1240000,0.30,Bond|Treasury,5,1.00
+FUND-C,Multi-Asset Fund,870000,0.22,Equity|Bond|ETF,5,1.00

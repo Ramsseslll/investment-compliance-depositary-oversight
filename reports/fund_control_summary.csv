@@ -1,0 +1,4 @@
+fund_id,fund_name,nav_pln,holdings_pln,cash_fa_pln,nav_tie_difference_pln,issuer_groups,exceptions
+FUND-A,Baltic Equity Strategy,1115000.00,875000.00,240000.00,0.00,6,4
+FUND-B,Core Income Fund,1240000.00,1125000.00,115000.00,0.00,6,2
+FUND-C,Multi-Asset Fund,870000.00,770000.00,100000.00,0.00,7,3

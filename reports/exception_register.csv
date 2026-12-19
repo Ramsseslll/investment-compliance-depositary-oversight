@@ -1,0 +1,10 @@
+issue_id,as_of,fund_id,category,item,expected,observed,difference,status,follow_up
+OPS-001,2026-11-30,FUND-A,Asset eligibility,A-007,ETF / Equity,Structured Note,—,Open,Confirm the fund mandate and investigate instrument classification.
+OPS-002,2026-11-30,FUND-C,Stale price,C-002,At most 5 days,10 days,5,Open,Check the latest independent price and valuation date.
+OPS-003,2026-11-30,FUND-C,Missing identifier,C-007,ISIN present,Blank,—,Open,Request and validate the missing instrument identifier.
+OPS-004,2026-11-30,FUND-A,Issuer limit,Northwind Group,25.0% of NAV,27.35% of NAV,2.35%,Open,"Confirm issuer grouping, mandate threshold and reported exposure."
+OPS-005,2026-11-30,FUND-B,Issuer limit,Northwind Group,30.0% of NAV,31.45% of NAV,1.45%,Open,"Confirm issuer grouping, mandate threshold and reported exposure."
+OPS-006,2026-11-30,FUND-A,Position difference,A-005,400,395,5,Open,Compare transaction history and settlement cut-off dates.
+OPS-007,2026-11-30,FUND-A,Unmatched custody position,A-X99,Fund accounting record,Custody only,—,Open,Request booking evidence and identify the position owner.
+OPS-008,2026-11-30,FUND-B,Cash difference,B-OPER,110000,109350,650,Open,"Match cash entries by reference, amount and settlement date."
+OPS-009,2026-11-30,FUND-C,Missing custody account,C-SETTLE,4000,No custody statement,—,Open,Request the missing independent cash statement.
