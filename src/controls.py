@@ -207,7 +207,7 @@ def write_outputs(root: Path, issues: list[dict], funds: list[dict], as_of: date
         if c[cat]:
             content.append(f"| {cat} | {c[cat]} |")
     content += ["", "The exception register records the source figures, check result and next review action.",
-                "All nine items remain open for review, with the supporting figures and next action recorded in the register.",
+                f"{len(issues)} items remain open for review, with the supporting figures and next action recorded in the register." if issues else "No open exception items were identified in this review.",
                 "", "## Method", "",
                 "Issuer exposure is grouped by fund and issuer and divided by the recorded fund NAV.",
                 "Eligibility and price-age tests follow the fund-level controls in `data/funds.csv`.",

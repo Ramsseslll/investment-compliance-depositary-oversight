@@ -1,5 +1,22 @@
 # Investment Compliance & Depositary Oversight
 
+## Quick start — GUI and terminal
+
+**Local interactive dashboard** (Python 3.11+ recommended):
+
+```bash
+python -m pip install -r requirements-gui.txt
+python gui_app.py
+```
+
+The interface opens in your browser at `http://127.0.0.1:7860`. Select **Run analysis**, then inspect tables and reports or download available exports. The terminal-only workflow is preserved:
+
+```bash
+python -m src.controls --as-of 2026-11-30
+```
+
+**Important:** Original workbook and presentation deliverables are fixed illustrative scenarios, not live reconciled ledgers. Re-running the Python analysis refreshes the applicable text/CSV/JSON outputs; it does not re-author Excel, PDF, DOCX or PowerPoint. See [GUI instructions](README_GUI.md) and [quality/review notes](docs/release_quality.md) for precise file behaviour.
+
 **Investment monitoring and reconciliation controls in Excel and Python.**
 
 This project combines portfolio holdings, fund mandate parameters and independent custody records into a single control review. It checks issuer concentration, asset eligibility, valuation dates, instrument identifiers, cash movements and security positions. Findings are collected in a traceable exception register with supporting figures and follow-up actions.
@@ -93,3 +110,14 @@ investment-compliance-depositary-oversight/
 ## Suggested review sequence
 
 Start with the fund-level overview, examine the two issuer-limit exceptions in `Issuer_Checks`, then compare the accounting and custody records. Use the exception register to trace the differences back to their source rows.
+
+## Interactive dashboard
+
+Run the Python analysis with a local browser interface:
+
+```bash
+python -m pip install -r requirements-gui.txt
+python gui_app.py
+```
+
+Full setup and usage: [README_GUI.md](README_GUI.md).

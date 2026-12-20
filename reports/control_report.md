@@ -24,7 +24,7 @@
 | Missing custody account | 1 |
 
 The exception register records the source figures, check result and next review action.
-All nine items remain open for review, with the supporting figures and next action recorded in the register.
+9 items remain open for review, with the supporting figures and next action recorded in the register.
 
 ## Method
 

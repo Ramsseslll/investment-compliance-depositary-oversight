@@ -92,5 +92,19 @@ class ControlReviewTests(unittest.TestCase):
             review(case)
 
 
+    def test_report_item_count_is_derived_not_hardcoded(self):
+        import tempfile
+        from src.controls import write_outputs
+        with tempfile.TemporaryDirectory() as td:
+            write_outputs(Path(td), self.issues[:2], self.funds, date(2026,11,30))
+            report = (Path(td)/'reports'/'control_report.md').read_text(encoding='utf-8')
+            self.assertIn('**2 items**', report)
+            self.assertIn('2 items remain open', report)
+            self.assertNotIn('All nine items', report)
+            write_outputs(Path(td), [], self.funds, date(2026,11,30))
+            no_flags=(Path(td)/'reports'/'control_report.md').read_text(encoding='utf-8')
+            self.assertIn('No open exception items', no_flags)
+
+
 if __name__=="__main__":
     unittest.main()

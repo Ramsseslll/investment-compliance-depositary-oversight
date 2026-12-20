@@ -1,0 +1,32 @@
+{
+  "title": "Investment Compliance & Depositary Oversight",
+  "subtitle": "Investment restrictions, issuer exposure, position matching and cash control.",
+  "commands": [
+    [
+      "{python}",
+      "-m",
+      "src.controls",
+      "--project",
+      ".",
+      "--as-of",
+      "{date}"
+    ]
+  ],
+  "date": "2026-11-30",
+  "primary": "reports/fund_control_summary.csv",
+  "secondary": "reports/exception_register.csv",
+  "markdown": "reports/control_report.md",
+  "images": [
+    "reports/overview_preview.png",
+    "reports/issuer_preview.png"
+  ],
+  "files": [
+    "reports/fund_control_summary.csv",
+    "reports/exception_register.csv",
+    "reports/control_report.md",
+    "workbook/investment_compliance_oversight.xlsx"
+  ],
+  "timeout": 70,
+  "focus": "Issuer concentration, eligibility rules, valuation data, custody controls and an exception register.",
+  "static_notice": "The Excel workbook and preview graphics show the packaged illustrative case. Changing the review date regenerates CSV/markdown checks only; it does not recalculate the workbook."
+}

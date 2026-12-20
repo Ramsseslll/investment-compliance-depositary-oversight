@@ -1,0 +1,11 @@
+test_bad_parameter_inputs_fail_before_execution (test_gui.DashboardTests.test_bad_parameter_inputs_fail_before_execution) ... ok
+test_config_accepted (test_gui.DashboardTests.test_config_accepted) ... ok
+test_date_validation (test_gui.DashboardTests.test_date_validation) ... ok
+test_param_command_compiles_without_shell (test_gui.DashboardTests.test_param_command_compiles_without_shell) ... ok
+test_relative_paths_only (test_gui.DashboardTests.test_relative_paths_only) ... ok
+test_runner_success_and_failure (test_gui.DashboardTests.test_runner_success_and_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.870s
+
+OK
